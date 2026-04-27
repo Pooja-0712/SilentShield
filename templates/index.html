@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>SilentShield Dashboard</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="container">
+
+<h1>🛡️ SilentShield AI Safety Dashboard</h1>
+<p class="subtitle">Google Cloud + Gemini powered emergency detection system</p>
+
+<div class="grid">
+
+<div class="card">
+<h2>🎙️ Voice / Text Input</h2>
+<textarea id="text" placeholder="Speak or type danger phrase..."></textarea>
+<br>
+<button onclick="startMic()">🎙️ Start Mic</button>
+<button onclick="analyze()">Analyze</button>
+</div>
+
+<div class="card">
+<h2>🧠 Google Gemini AI</h2>
+<h3 id="risk">Risk: --</h3>
+<p id="context">Waiting for input...</p>
+</div>
+
+<div class="card">
+<h2>📍 Google Maps Location</h2>
+<p id="location">Location not captured</p>
+<button onclick="getLocation()">Get Live Location</button>
+</div>
+
+<div class="card">
+<h2>🔔 Firebase Cloud Messaging</h2>
+<p id="alert">No alert triggered yet</p>
+</div>
+
+<div class="card">
+<h2>🔊 TensorFlow Lite</h2>
+<p>On-device sound detection: scream, crash, glass breaking</p>
+</div>
+
+<div class="card">
+<h2>📊 BigQuery Analytics</h2>
+<p>High-risk zones, crime pattern analysis, heatmaps</p>
+</div>
+
+<div class="card">
+<h2>⚙️ Cloud Functions</h2>
+<p>If danger is detected → alert workflow is triggered automatically</p>
+</div>
+
+<div class="card">
+<h2>🗄️ Firebase Database</h2>
+<p>Stores user profile, contacts, alerts, and emergency logs</p>
+</div>
+
+</div>
+
+</div>
+
+<script src="/static/script.js"></script>
+</body>
+</html>
